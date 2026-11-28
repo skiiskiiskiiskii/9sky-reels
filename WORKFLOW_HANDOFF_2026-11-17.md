@@ -326,3 +326,14 @@
   his red inside the collar / hood); plain cuts at real speed; V01 pages (black / white, HIS / HERS); pair or 2 x 2 finale.
 - `tool/build_1127b.py`: BT34 hers outside. his inside. / BT35 one red for two. (both COUPLE one take) / BT36 look at
   her shoes. then his collar. (QZ only) / BT37 black and white. red inside. (bright) / BT38 her heels. his hood. (zip only).
+
+## 2026-11-28: numbers + 1128a (BT39-BT48)
+- Metricool 11-28 13:30: BT30 "don't date someone who matches you." 3.6K (68.7 %, 6.1 s avg, 30 saves) - the best BT so
+  far, above V01 "bad together." (3.2K); then BT14 "she ruined him." 2.4K, BT26 "same red. two zips." 2.3K, BT35 "one
+  red for two." 2.3K (19 saves). The 1127a text cards held worse (label 54 %, quote 60 %, chat 64 % past 3 s).
+  Working lines: a short relationship statement / advice (BT30) or a plain statement of what is shown (BT35).
+- 1128a (`tool/build_1128a.py`, clean look): BT39 date someone who notices the collar. / BT40 if she wears red bottoms,
+  check his collar. / BT41 he matches her. not the other way around. / BT42 the red is for her. / BT43 black for him.
+  white for her. red for both. / BT44 only she knows it's red inside. / BT45 matching without matching. / BT46 his
+  favorite color is her shoes. / BT47 red is in the details. / BT48 couples that match last longer.
+  Hooks: 4 COUPLE one takes, 2 her hand -> walk (BT30's hook), 2 mixes, 2 bright. `hand_walk()` helper in the build.
